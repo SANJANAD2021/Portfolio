@@ -1,0 +1,96 @@
+/* Reset and general */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #071c2f, #0b3c5d);
+  color: white;
+}
+
+/* Header */
+header {
+  background: transparent;
+  text-align: center;
+  padding: 50px 20px;
+  position: relative;
+}
+
+header::before {
+  content: "";
+  position: absolute;
+  width: 450px;
+  height: 450px;
+  background: #00c8ff;
+  filter: blur(180px);
+  opacity: 0.25;
+  top: 20%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: -1;
+}
+
+header h1 {
+  font-size: 50px;
+  color: #00c8ff;
+}
+
+header p {
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+/* Navigation */
+nav {
+  text-align: center;
+  background: rgba(0,0,0,0.3);
+  padding: 15px 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 20px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #00c8ff;
+}
+
+/* Sections */
+section {
+  max-width: 800px;
+  margin: 60px auto;
+  padding: 40px 20px;
+  background: rgba(0,0,0,0.2);
+  border-radius: 12px;
+  text-align: center;
+}
+
+.separator {
+  height: 2px;
+  background-color: #00c8ff;
+  width: 50px;
+  margin: 15px auto;
+  border-radius: 5px;
+}
+
+section h2 {
+  font-size: 32px;
+  color: #00c8ff;
+  margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: rgba(0,0,0,0.3);
+  margin-top: 50px;
+  color: white;
+}
